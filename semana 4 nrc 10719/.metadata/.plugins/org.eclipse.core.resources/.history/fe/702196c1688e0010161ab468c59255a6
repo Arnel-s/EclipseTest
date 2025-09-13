@@ -1,0 +1,17 @@
+package arreglo;
+
+import java.util.ArrayList;
+
+import clase.Estudiante;
+public class ArregloEstudiante {
+	private ArrayList<Estudiante>estu;
+	public  ArregloEstudiante() {
+		estu = new ArrayList<Estudiante>();
+		Adicionar
+	}
+
+	public void Adicionar( Estudiante x ) {
+		estu.add(x);
+	}
+
+}

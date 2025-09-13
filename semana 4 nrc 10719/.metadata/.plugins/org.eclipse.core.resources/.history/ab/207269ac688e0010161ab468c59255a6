@@ -1,0 +1,14 @@
+package arreglo;
+
+import java.util.ArrayList;
+
+import clase.Estudiante;
+public class ArregloEstudiante {
+	private ArrayList<Estudiante>estu;
+	public  ArregloEstudiante() {
+		estu = new Estudiante(0, null, 0, 0)
+	}
+
+	
+
+}

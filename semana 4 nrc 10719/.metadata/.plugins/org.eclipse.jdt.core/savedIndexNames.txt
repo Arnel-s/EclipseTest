@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\arnel\OneDrive\Desktop\semana 4 nrc 10719\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+1904366504.index
+3522233446.index
